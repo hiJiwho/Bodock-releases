@@ -1,0 +1,16 @@
+{
+  "version": "0.7.1.0",
+  "defaultWallpaper": "https://raw.githubusercontent.com/hiJiwho/Bodock-releases/main/wallpapers/default.jpg",
+  "fallbackUrls": [
+    "https://raw.githubusercontent.com/hiJiwho/Bodock-releases/main/wallpapers/default.png",
+    "https://raw.githubusercontent.com/hiJiwho/Bodock-releases/main/wallpapers/default.webp"
+  ],
+  "wallpapers": [
+    {
+      "id": "default",
+      "name": "Bo-dock 공식 기본 배경",
+      "url": "https://raw.githubusercontent.com/hiJiwho/Bodock-releases/main/wallpapers/default.jpg",
+      "dark": true
+    }
+  ]
+}
